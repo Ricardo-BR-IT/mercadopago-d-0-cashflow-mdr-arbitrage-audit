@@ -1,0 +1,27 @@
+{
+  "slug": "mercadopago-d-0-cashflow-mdr-arbitrage-audit",
+  "name": "MercadoPago D+0 Cashflow & MDR Arbitrage Auditor",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • FinOps & Fee Optimization",
+  "pitch_summary": "Automates the reconciliation of Mercado Pago net settlements across D+0, D+14, and D+30 liberation schedules, preventing hidden MDR leakage and gateway fee discrepancies by 4.2% on monthly gross volume.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "audit_liberation_schedules",
+    "reconcile_net_settlements",
+    "calculate_mdr_arbitrage"
+  ],
+  "sample_payload": {
+    "store_id": "MP_BR_98432109",
+    "gross_volume_brl": 450000.0,
+    "default_liberation_profile": "D+14",
+    "enable_instant_d0_arbitrage": true,
+    "max_acceptable_mdr_bps": 399,
+    "webhook_secret_key": "sec_live_mp_8f7b2e1a9c3d"
+  },
+  "scopes": [
+    "read",
+    "write",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/6oU00l0NH6y6e8AcEr9N145"
+}
